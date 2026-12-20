@@ -28,3 +28,11 @@ dialog{width:min(480px,94vw);max-height:80dvh;background:#fff8e4;color:#29392f;b
 #panel:has(#holidayCard) h2{font-size:clamp(19px,3vw,28px);margin:5px 28px 10px 0}
 #items a:has(#holidayCard){display:block;padding:0;line-height:0}
 #holidayCard{display:block;width:auto;height:auto;max-width:min(980px,calc(96vw - 36px));max-height:calc(94dvh - 100px);object-fit:contain}
+
+/* Quieter chrome: title + sound on top, Pip's line + action below. */
+#place,#journal{display:none}
+.top{padding-top:9px;padding-bottom:9px}
+.top button{padding:5px 10px;background:transparent;border-color:#56644f;color:#cfd3bd}
+.status>div>small{display:none}
+.status{padding-top:7px;padding-bottom:max(7px,env(safe-area-inset-bottom))}
+#portrait{width:32px;height:32px}
