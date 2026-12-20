@@ -96,7 +96,7 @@ function drawHost(t){
   g.restore()
 }
 function openHolidayCard(){
-  $('tag').textContent='INKWELL VILLAGE · DECEMBER 2026';
+  $('tag').textContent='DESIGN WITH AI 2026 VILLAGE · DECEMBER';
   $('heading').textContent='A postcard from Xinran';
   const image=document.createElement('img');image.id='holidayCard';image.src='holiday-card.png';
   image.alt='Dear reader, thank you for reading along this year, from wherever you are and in whatever language you think in. It truly means the world. See you in 2027. Xinran. To you, wherever you’re reading this, anywhere in the world.';

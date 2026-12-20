@@ -26,7 +26,7 @@ function clickMailbox(a,b){
 function openMailbox(){
   if(room>=0||panel.open)return;
   mailboxVisited=true;keys.clear();route=[];arrive=null;
-  $('tag').textContent='INKWELL VILLAGE POST · DECEMBER 2026';$('heading').textContent='Dear Design with AI,';
+  $('tag').textContent='DESIGN WITH AI 2026 VILLAGE POST · DECEMBER';$('heading').textContent='Dear Design with AI,';
   $('items').replaceChildren($('postcardTemplate').content.cloneNode(true));
   const form=$('letterForm'),note=$('letterBody'),send=$('sendLetter'),status=$('letterStatus');
   note.value=postcardText;
