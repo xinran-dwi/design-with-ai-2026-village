@@ -36,3 +36,11 @@ dialog{width:min(480px,94vw);max-height:80dvh;background:#fff8e4;color:#29392f;b
 .status>div>small{display:none}
 .status{padding-top:7px;padding-bottom:max(7px,env(safe-area-inset-bottom))}
 #portrait{width:32px;height:32px}
+
+/* Retro visit counter */
+.visits{display:flex;align-items:center;gap:7px;color:#cfd3bd;font:bold 11px ui-monospace,Menlo,monospace;letter-spacing:.08em;margin-right:4px}
+.visits[hidden]{display:none}
+.visits .star{color:#e4af55}
+.visits .digits{display:flex;gap:1px}
+.visits b{display:inline-block;min-width:12px;text-align:center;background:#1f2a23;color:#ffdf83;border:1px solid #56644f;border-radius:2px;padding:2px 1px;font-size:12px;letter-spacing:0}
+@media(max-width:660px){.visits .label{display:none}.visits{gap:5px}}
