@@ -44,3 +44,17 @@ dialog{width:min(480px,94vw);max-height:80dvh;background:#fff8e4;color:#29392f;b
 .visits .digits{display:flex;gap:1px}
 .visits b{display:inline-block;min-width:12px;text-align:center;background:#1f2a23;color:#ffdf83;border:1px solid #56644f;border-radius:2px;padding:2px 1px;font-size:12px;letter-spacing:0}
 @media(max-width:660px){.visits .label{display:none}.visits{gap:5px}}
+
+/* Landing welcome card replaces the bottom guide bar */
+.status{display:none!important}
+#welcome{text-align:center;width:min(430px,92vw);margin:auto}
+#welcome .pip{display:block;margin:0 auto 12px;image-rendering:pixelated;border:2px solid #344334;border-radius:12px}
+#welcome small{color:#8d4b36}
+#welcome h2{margin:8px 0 10px;font-size:30px}
+#welcome p{line-height:1.5;margin:0 0 14px}
+.howto{list-style:none;padding:9px 0;margin:0 0 18px;border-top:1px dashed #c4bea4;border-bottom:1px dashed #c4bea4;font:bold 12px/1.9 ui-monospace,Menlo,monospace;color:#6a705f}
+.howto b{color:#29392f}
+.welcomeActions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#startExploring{background:#374c3e;color:#fff2d0}
+#startExploring:hover,#startExploring:focus-visible{background:#ffdf83;color:#29392f}
+@media(max-width:660px){.howto .keys{display:none}}
